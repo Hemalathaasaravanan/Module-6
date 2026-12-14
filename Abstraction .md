@@ -43,8 +43,8 @@ class Circle(Shape):
     def __init__(self, radius=7):
         self.radius = radius
     def calculate_area(self):
-
         return math.pi * self.radius * self.radius
+
 r = Rectangle()
 c = Circle()
 
